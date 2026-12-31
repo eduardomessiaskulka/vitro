@@ -1,0 +1,511 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Vitro · Privacy policy</title>
+    <meta name="description" content="Vitro apps have no accounts and no servers, and they collect no data about you.">
+    <link rel="icon" href="../apoie/icones/suite.png">
+    <style>
+        :root {
+            color-scheme: light dark;
+            --fundo: #eef1f8;
+            --mancha-1: #8ab4ff;
+            --mancha-2: #ff9ec4;
+            --mancha-3: #b9a2ff;
+            --cartao: rgb(255 255 255 / 0.62);
+            --cartao-aro: rgb(255 255 255 / 0.9);
+            --linha: rgb(0 0 0 / 0.08);
+            --texto: #1d1d1f;
+            --texto-suave: rgb(29 29 31 / 0.72);
+            --texto-fraco: rgb(29 29 31 / 0.5);
+            --acento: #007aff;
+            --sombra: 0 24px 60px rgb(40 50 90 / 0.18);
+            --fonte: 'Segoe UI Variable Text', 'Segoe UI', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+            --fonte-titulo: 'Segoe UI Variable Display', 'Segoe UI', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --fundo: #0e0f15;
+                --mancha-1: #1f4fd1;
+                --mancha-2: #b0245c;
+                --mancha-3: #5b33c9;
+                --cartao: rgb(30 31 38 / 0.62);
+                --cartao-aro: rgb(255 255 255 / 0.14);
+                --linha: rgb(255 255 255 / 0.1);
+                --texto: #f5f5f7;
+                --texto-suave: rgb(245 245 247 / 0.76);
+                --texto-fraco: rgb(245 245 247 / 0.5);
+                --acento: #0a84ff;
+                --sombra: 0 24px 60px rgb(0 0 0 / 0.45);
+            }
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+        }
+
+        body {
+            min-height: 100vh;
+            padding: 40px 16px 32px;
+            background: var(--fundo);
+            color: var(--texto);
+            font: 15px/1.6 var(--fonte);
+            overflow-x: hidden;
+        }
+
+        .fundo {
+            position: fixed;
+            inset: 0;
+            z-index: -1;
+            overflow: hidden;
+            pointer-events: none;
+
+            span {
+                position: absolute;
+                width: 46vmax;
+                height: 46vmax;
+                border-radius: 50%;
+                filter: blur(80px);
+                opacity: 0.55;
+            }
+
+            span:nth-child(1) { top: -14vmax; left: -10vmax; background: var(--mancha-1); }
+            span:nth-child(2) { bottom: -18vmax; right: -12vmax; background: var(--mancha-2); }
+            span:nth-child(3) { top: 30%; left: 55%; width: 30vmax; height: 30vmax; background: var(--mancha-3); opacity: 0.4; }
+        }
+
+        main {
+            width: min(720px, 100%);
+            margin: 0 auto;
+            padding: 36px 34px 30px;
+            border-radius: 32px;
+            background: var(--cartao);
+            backdrop-filter: blur(28px) saturate(170%);
+            -webkit-backdrop-filter: blur(28px) saturate(170%);
+            box-shadow: inset 0 1px 0 var(--cartao-aro), inset 0 0 0 1px var(--linha), var(--sombra);
+        }
+
+        .icone {
+            display: block;
+            width: 64px;
+            height: 64px;
+            margin-bottom: 14px;
+            filter: drop-shadow(0 8px 14px rgb(0 0 0 / 0.2));
+        }
+
+        h1 {
+            font: 700 30px/1.2 var(--fonte-titulo);
+            letter-spacing: -0.01em;
+        }
+
+        .data {
+            margin-top: 4px;
+            font-size: 13px;
+            color: var(--texto-fraco);
+        }
+
+        .resumo {
+            margin-top: 18px;
+            font-size: 17px;
+            font-weight: 600;
+            line-height: 1.5;
+        }
+
+        section {
+            margin-top: 26px;
+            padding-top: 22px;
+            border-top: 1px solid var(--linha);
+        }
+
+        h2 {
+            font: 650 17px/1.3 var(--fonte-titulo);
+        }
+
+        section p,
+        section li {
+            color: var(--texto-suave);
+        }
+
+        section p {
+            margin-top: 8px;
+        }
+
+        ul {
+            margin-top: 8px;
+            padding-left: 20px;
+            display: grid;
+            gap: 6px;
+        }
+
+        a {
+            color: var(--acento);
+        }
+
+        footer {
+            width: min(720px, 100%);
+            margin: 18px auto 0;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 6px 14px;
+            font-size: 13px;
+
+            a {
+                color: var(--texto-fraco);
+                text-decoration: none;
+            }
+
+            a[aria-current] {
+                color: var(--texto);
+                font-weight: 600;
+            }
+        }
+
+        @media (max-width: 480px) {
+            main {
+                padding: 28px 20px 24px;
+                border-radius: 26px;
+            }
+
+            h1 {
+                font-size: 26px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="fundo" aria-hidden="true"><span></span><span></span><span></span></div>
+
+    <main>
+        <img class="icone" src="../apoie/icones/suite.png" alt="" width="64" height="64">
+        <h1 id="titulo"></h1>
+        <p class="data" id="data"></p>
+        <p class="resumo" id="resumo"></p>
+        <div id="secoes"></div>
+    </main>
+    <footer id="idiomas"></footer>
+
+    <script>
+        // Contato que aparece no fim da página. Deixe vazio para indicar o contato de suporte da Store.
+        const CONTATO = '';
+        const ATUALIZADA = '2026-12-28';
+
+        const TEXTOS = {
+            'pt-BR': {
+                nome: 'Português',
+                titulo: 'Política de privacidade',
+                data: 'Apps Vitro · atualizada em {data}',
+                resumo: 'Os apps Vitro não têm conta nem servidor e não coletam dados sobre você. O que você cria nos apps fica no seu computador.',
+                secoes: [
+                    { t: 'O que fica no seu computador', p: 'Tudo o que você cria nos apps é salvo em arquivos na sua conta do Windows: notas, tarefas, metas, mapas mentais, quadros, entradas e fotos do diário, lançamentos financeiros, registros de compra e venda, o histórico da área de transferência, as capturas de tela, o índice de pesquisa e as preferências. Nada disso é enviado para nós nem para ninguém. Você pode apagar esses dados no próprio app.' },
+                    {
+                        t: 'Quando um app usa a internet', p: 'Só estes apps se conectam à internet, e só para isto:', itens: [
+                            'Vitro Convert e Vitro Search baixam cotações de moedas de open.er-api.com e api.frankfurter.dev. O pedido não leva nenhum dado seu.',
+                            'Vitro Widgets e Vitro Suite buscam a previsão do tempo no Open-Meteo (open-meteo.com) para a cidade que você digitar. Os apps não acessam a sua localização.',
+                            'Vitro Wallpapers baixa imagens e vídeos de domínio público ou com licença Creative Commons do Wikimedia Commons e da NASA.',
+                        ], depois: 'Como em qualquer acesso à internet, esses serviços recebem o endereço IP do seu computador e seguem as próprias políticas de privacidade. Os outros apps não usam a internet.',
+                    },
+                    { t: 'Links que abrem o navegador', p: 'A pesquisa na web do Vitro Search abre o buscador que você escolher (Google, Bing, DuckDuckGo ou Ecosia). “Apoie o criador” abre a página de apoio do Vitro. Se você quiser doar, o pagamento é feito pelo Pix, pelo Ko-fi ou pelo PayPal e não passa pelos apps. A doação é opcional e não libera nada.' },
+                    {
+                        t: 'Recursos do Windows que alguns apps usam', itens: [
+                            'Vitro Diary pode usar o Windows Hello para trancar o diário. A biometria fica com o Windows: o app só fica sabendo se a confirmação deu certo.',
+                            'Vitro Clip guarda o histórico da área de transferência só no computador. Você pode pausar a captura quando quiser.',
+                            'Vitro Shot captura a tela só quando você pede.',
+                            'Vitro Island lê a música ou o vídeo que está tocando para mostrar na ilha.',
+                            'Vitro Bar mostra no dock os programas abertos.',
+                            'Vitro Search indexa o menu Iniciar e as suas pastas pessoais, só no computador.',
+                            'Vitro Sound e Vitro Control mudam o volume, o brilho, o Wi-Fi e o Bluetooth quando você usa os controles deles.',
+                        ],
+                    },
+                    { t: 'Sem anúncios e sem rastreamento', p: 'Os apps não mostram anúncios, não usam ferramentas de análise nem de rastreamento e não vendem nem compartilham dados. Como não coletamos dados, também não coletamos dados de crianças.' },
+                    { t: 'Microsoft Store', p: 'A instalação e as atualizações são feitas pela Microsoft Store, que segue a declaração de privacidade da Microsoft.' },
+                    { t: 'Mudanças e contato', p: 'Se esta política mudar, a data no topo muda junto.', contato: 'Dúvidas: ', semContato: 'Dúvidas: use o contato de suporte na página do app na Microsoft Store.' },
+                ],
+            },
+            en: {
+                nome: 'English',
+                titulo: 'Privacy policy',
+                data: 'Vitro apps · updated {data}',
+                resumo: 'Vitro apps have no accounts and no servers, and they collect no data about you. What you create in the apps stays on your computer.',
+                secoes: [
+                    { t: 'What stays on your computer', p: 'Everything you create in the apps is saved in files in your Windows account: notes, tasks, goals, mind maps, boards, journal entries and photos, financial records, buying and selling records, clipboard history, screenshots, the search index and your settings. None of it is sent to us or to anyone else. You can delete this data in the app itself.' },
+                    {
+                        t: 'When an app uses the internet', p: 'Only these apps connect to the internet, and only for this:', itens: [
+                            'Vitro Convert and Vitro Search download currency exchange rates from open.er-api.com and api.frankfurter.dev. The request carries none of your data.',
+                            'Vitro Widgets and Vitro Suite get the weather forecast from Open-Meteo (open-meteo.com) for the city you type. The apps do not access your location.',
+                            'Vitro Wallpapers downloads public-domain and Creative Commons images and videos from Wikimedia Commons and NASA.',
+                        ], depois: 'As with any internet connection, these services receive your computer’s IP address and follow their own privacy policies. The other apps do not use the internet.',
+                    },
+                    { t: 'Links that open your browser', p: 'Web search in Vitro Search opens the search engine you choose (Google, Bing, DuckDuckGo or Ecosia). “Support the creator” opens the Vitro support page. If you choose to donate, the payment is made through Pix, Ko-fi or PayPal and never passes through the apps. Donating is optional and unlocks nothing.' },
+                    {
+                        t: 'Windows features some apps use', itens: [
+                            'Vitro Diary can use Windows Hello to lock your journal. Biometrics stay with Windows: the app only learns whether the check succeeded.',
+                            'Vitro Clip keeps your clipboard history on your computer only. You can pause it at any time.',
+                            'Vitro Shot captures the screen only when you ask it to.',
+                            'Vitro Island reads the song or video that is playing to show it in the island.',
+                            'Vitro Bar shows your open programs in the dock.',
+                            'Vitro Search indexes the Start menu and your personal folders, on your computer only.',
+                            'Vitro Sound and Vitro Control change volume, brightness, Wi-Fi and Bluetooth when you use their controls.',
+                        ],
+                    },
+                    { t: 'No ads, no tracking', p: 'The apps show no ads, use no analytics or tracking tools, and do not sell or share data. Because we collect no data, we collect no data from children either.' },
+                    { t: 'Microsoft Store', p: 'Installation and updates go through the Microsoft Store, which follows the Microsoft Privacy Statement.' },
+                    { t: 'Changes and contact', p: 'If this policy changes, the date at the top changes too.', contato: 'Questions: ', semContato: 'Questions: use the support contact on the app’s Microsoft Store page.' },
+                ],
+            },
+            es: {
+                nome: 'Español',
+                titulo: 'Política de privacidad',
+                data: 'Apps Vitro · actualizada el {data}',
+                resumo: 'Las apps Vitro no tienen cuentas ni servidores y no recopilan datos sobre ti. Lo que creas en las apps se queda en tu ordenador.',
+                secoes: [
+                    { t: 'Lo que se queda en tu ordenador', p: 'Todo lo que creas en las apps se guarda en archivos de tu cuenta de Windows: notas, tareas, metas, mapas mentales, pizarras, entradas y fotos del diario, movimientos financieros, registros de compraventa, el historial del portapapeles, las capturas de pantalla, el índice de búsqueda y tus ajustes. Nada de esto se nos envía a nosotros ni a nadie. Puedes borrar estos datos desde la propia app.' },
+                    {
+                        t: 'Cuando una app usa internet', p: 'Solo estas apps se conectan a internet, y solo para esto:', itens: [
+                            'Vitro Convert y Vitro Search descargan tipos de cambio de open.er-api.com y api.frankfurter.dev. La petición no lleva ningún dato tuyo.',
+                            'Vitro Widgets y Vitro Suite obtienen el pronóstico del tiempo de Open-Meteo (open-meteo.com) para la ciudad que escribas. Las apps no acceden a tu ubicación.',
+                            'Vitro Wallpapers descarga imágenes y vídeos de dominio público o con licencia Creative Commons de Wikimedia Commons y la NASA.',
+                        ], depois: 'Como en cualquier conexión a internet, estos servicios reciben la dirección IP de tu ordenador y siguen sus propias políticas de privacidad. Las demás apps no usan internet.',
+                    },
+                    { t: 'Enlaces que abren el navegador', p: 'La búsqueda web de Vitro Search abre el buscador que elijas (Google, Bing, DuckDuckGo o Ecosia). «Apoya al creador» abre la página de apoyo de Vitro. Si decides donar, el pago se hace por Pix, Ko-fi o PayPal y nunca pasa por las apps. La donación es opcional y no desbloquea nada.' },
+                    {
+                        t: 'Funciones de Windows que usan algunas apps', itens: [
+                            'Vitro Diary puede usar Windows Hello para bloquear el diario. La biometría se queda en Windows: la app solo sabe si la verificación salió bien.',
+                            'Vitro Clip guarda el historial del portapapeles solo en tu ordenador. Puedes pausarlo cuando quieras.',
+                            'Vitro Shot captura la pantalla solo cuando se lo pides.',
+                            'Vitro Island lee la canción o el vídeo que se está reproduciendo para mostrarlo en la isla.',
+                            'Vitro Bar muestra en el dock los programas abiertos.',
+                            'Vitro Search indexa el menú Inicio y tus carpetas personales, solo en tu ordenador.',
+                            'Vitro Sound y Vitro Control cambian el volumen, el brillo, el wifi y el Bluetooth cuando usas sus controles.',
+                        ],
+                    },
+                    { t: 'Sin anuncios ni rastreo', p: 'Las apps no muestran anuncios, no usan herramientas de análisis ni de rastreo y no venden ni comparten datos. Como no recopilamos datos, tampoco recopilamos datos de menores.' },
+                    { t: 'Microsoft Store', p: 'La instalación y las actualizaciones se hacen a través de Microsoft Store, que sigue la declaración de privacidad de Microsoft.' },
+                    { t: 'Cambios y contacto', p: 'Si esta política cambia, la fecha de arriba también cambia.', contato: 'Dudas: ', semContato: 'Dudas: usa el contacto de soporte de la página de la app en Microsoft Store.' },
+                ],
+            },
+            fr: {
+                nome: 'Français',
+                titulo: 'Politique de confidentialité',
+                data: 'Apps Vitro · mise à jour le {data}',
+                resumo: 'Les apps Vitro n’ont ni compte ni serveur et ne collectent aucune donnée sur vous. Ce que vous créez dans les apps reste sur votre ordinateur.',
+                secoes: [
+                    { t: 'Ce qui reste sur votre ordinateur', p: 'Tout ce que vous créez dans les apps est enregistré dans des fichiers de votre compte Windows : notes, tâches, objectifs, cartes mentales, tableaux, entrées et photos du journal, opérations financières, achats et ventes, historique du presse-papiers, captures d’écran, index de recherche et réglages. Rien de tout cela ne nous est envoyé, ni à personne d’autre. Vous pouvez supprimer ces données dans l’app elle-même.' },
+                    {
+                        t: 'Quand une app utilise Internet', p: 'Seules ces apps se connectent à Internet, et uniquement pour ceci :', itens: [
+                            'Vitro Convert et Vitro Search téléchargent les taux de change depuis open.er-api.com et api.frankfurter.dev. La requête ne contient aucune de vos données.',
+                            'Vitro Widgets et Vitro Suite récupèrent la météo auprès d’Open-Meteo (open-meteo.com) pour la ville que vous saisissez. Les apps n’accèdent pas à votre position.',
+                            'Vitro Wallpapers télécharge des images et des vidéos du domaine public ou sous licence Creative Commons depuis Wikimedia Commons et la NASA.',
+                        ], depois: 'Comme pour toute connexion à Internet, ces services reçoivent l’adresse IP de votre ordinateur et appliquent leur propre politique de confidentialité. Les autres apps n’utilisent pas Internet.',
+                    },
+                    { t: 'Liens qui ouvrent le navigateur', p: 'La recherche web de Vitro Search ouvre le moteur de recherche de votre choix (Google, Bing, DuckDuckGo ou Ecosia). « Soutenir le créateur » ouvre la page de soutien de Vitro. Si vous choisissez de faire un don, le paiement passe par Pix, Ko-fi ou PayPal, jamais par les apps. Le don est facultatif et ne débloque rien.' },
+                    {
+                        t: 'Fonctions de Windows utilisées par certaines apps', itens: [
+                            'Vitro Diary peut utiliser Windows Hello pour verrouiller le journal. La biométrie reste dans Windows : l’app sait seulement si la vérification a réussi.',
+                            'Vitro Clip conserve l’historique du presse-papiers uniquement sur votre ordinateur. Vous pouvez le mettre en pause à tout moment.',
+                            'Vitro Shot ne capture l’écran que lorsque vous le demandez.',
+                            'Vitro Island lit le morceau ou la vidéo en cours de lecture pour l’afficher dans l’île.',
+                            'Vitro Bar affiche vos programmes ouverts dans le dock.',
+                            'Vitro Search indexe le menu Démarrer et vos dossiers personnels, uniquement sur votre ordinateur.',
+                            'Vitro Sound et Vitro Control modifient le volume, la luminosité, le Wi-Fi et le Bluetooth quand vous utilisez leurs commandes.',
+                        ],
+                    },
+                    { t: 'Ni publicité ni pistage', p: 'Les apps n’affichent aucune publicité, n’utilisent aucun outil d’analyse ou de pistage et ne vendent ni ne partagent de données. Comme nous ne collectons aucune donnée, nous n’en collectons pas non plus sur les enfants.' },
+                    { t: 'Microsoft Store', p: 'L’installation et les mises à jour passent par le Microsoft Store, qui applique la déclaration de confidentialité de Microsoft.' },
+                    { t: 'Modifications et contact', p: 'Si cette politique change, la date en haut change aussi.', contato: 'Questions : ', semContato: 'Questions : utilisez le contact d’assistance de la page de l’app sur le Microsoft Store.' },
+                ],
+            },
+            de: {
+                nome: 'Deutsch',
+                titulo: 'Datenschutzerklärung',
+                data: 'Vitro-Apps · aktualisiert am {data}',
+                resumo: 'Vitro-Apps haben keine Konten und keine Server und sammeln keine Daten über dich. Was du in den Apps erstellst, bleibt auf deinem Computer.',
+                secoes: [
+                    { t: 'Was auf deinem Computer bleibt', p: 'Alles, was du in den Apps erstellst, wird in Dateien in deinem Windows-Konto gespeichert: Notizen, Aufgaben, Ziele, Mindmaps, Whiteboards, Tagebucheinträge und Fotos, Finanzbuchungen, An- und Verkäufe, der Zwischenablageverlauf, Screenshots, der Suchindex und deine Einstellungen. Nichts davon wird an uns oder an andere gesendet. Du kannst diese Daten in der App selbst löschen.' },
+                    {
+                        t: 'Wenn eine App das Internet nutzt', p: 'Nur diese Apps verbinden sich mit dem Internet, und nur dafür:', itens: [
+                            'Vitro Convert und Vitro Search laden Wechselkurse von open.er-api.com und api.frankfurter.dev. Die Anfrage enthält keine Daten von dir.',
+                            'Vitro Widgets und Vitro Suite holen die Wettervorhersage von Open-Meteo (open-meteo.com) für die Stadt, die du eingibst. Die Apps greifen nicht auf deinen Standort zu.',
+                            'Vitro Wallpapers lädt gemeinfreie oder unter Creative Commons lizenzierte Bilder und Videos von Wikimedia Commons und der NASA.',
+                        ], depois: 'Wie bei jeder Internetverbindung erhalten diese Dienste die IP-Adresse deines Computers und folgen ihren eigenen Datenschutzrichtlinien. Die anderen Apps nutzen das Internet nicht.',
+                    },
+                    { t: 'Links, die den Browser öffnen', p: 'Die Websuche von Vitro Search öffnet die Suchmaschine deiner Wahl (Google, Bing, DuckDuckGo oder Ecosia). „Den Entwickler unterstützen“ öffnet die Unterstützungsseite von Vitro. Wenn du spenden möchtest, läuft die Zahlung über Pix, Ko-fi oder PayPal und nie über die Apps. Spenden ist freiwillig und schaltet nichts frei.' },
+                    {
+                        t: 'Windows-Funktionen, die manche Apps nutzen', itens: [
+                            'Vitro Diary kann das Tagebuch mit Windows Hello sperren. Biometrische Daten bleiben bei Windows: Die App erfährt nur, ob die Prüfung geklappt hat.',
+                            'Vitro Clip speichert den Zwischenablageverlauf nur auf deinem Computer. Du kannst die Aufzeichnung jederzeit pausieren.',
+                            'Vitro Shot nimmt den Bildschirm nur auf, wenn du es möchtest.',
+                            'Vitro Island liest das gerade laufende Lied oder Video, um es in der Insel anzuzeigen.',
+                            'Vitro Bar zeigt deine geöffneten Programme im Dock.',
+                            'Vitro Search indiziert das Startmenü und deine persönlichen Ordner, nur auf deinem Computer.',
+                            'Vitro Sound und Vitro Control ändern Lautstärke, Helligkeit, WLAN und Bluetooth, wenn du ihre Regler benutzt.',
+                        ],
+                    },
+                    { t: 'Keine Werbung, kein Tracking', p: 'Die Apps zeigen keine Werbung, nutzen keine Analyse- oder Tracking-Tools und verkaufen oder teilen keine Daten. Da wir keine Daten sammeln, sammeln wir auch keine Daten von Kindern.' },
+                    { t: 'Microsoft Store', p: 'Installation und Updates laufen über den Microsoft Store, für den die Datenschutzerklärung von Microsoft gilt.' },
+                    { t: 'Änderungen und Kontakt', p: 'Wenn sich diese Erklärung ändert, ändert sich auch das Datum oben.', contato: 'Fragen: ', semContato: 'Fragen: Nutze den Support-Kontakt auf der Seite der App im Microsoft Store.' },
+                ],
+            },
+            it: {
+                nome: 'Italiano',
+                titulo: 'Informativa sulla privacy',
+                data: 'App Vitro · aggiornata il {data}',
+                resumo: 'Le app Vitro non hanno account né server e non raccolgono dati su di te. Quello che crei nelle app resta sul tuo computer.',
+                secoes: [
+                    { t: 'Cosa resta sul tuo computer', p: 'Tutto quello che crei nelle app viene salvato in file del tuo account Windows: note, attività, obiettivi, mappe mentali, lavagne, pagine e foto del diario, movimenti finanziari, compravendite, la cronologia degli appunti, gli screenshot, l’indice di ricerca e le impostazioni. Niente di tutto questo viene inviato a noi o ad altri. Puoi eliminare questi dati dall’app stessa.' },
+                    {
+                        t: 'Quando un’app usa Internet', p: 'Solo queste app si collegano a Internet, e solo per questo:', itens: [
+                            'Vitro Convert e Vitro Search scaricano i tassi di cambio da open.er-api.com e api.frankfurter.dev. La richiesta non contiene nessun tuo dato.',
+                            'Vitro Widgets e Vitro Suite ottengono le previsioni meteo da Open-Meteo (open-meteo.com) per la città che scrivi. Le app non accedono alla tua posizione.',
+                            'Vitro Wallpapers scarica immagini e video di pubblico dominio o con licenza Creative Commons da Wikimedia Commons e dalla NASA.',
+                        ], depois: 'Come per ogni connessione a Internet, questi servizi ricevono l’indirizzo IP del tuo computer e seguono le proprie informative sulla privacy. Le altre app non usano Internet.',
+                    },
+                    { t: 'Link che aprono il browser', p: 'La ricerca web di Vitro Search apre il motore di ricerca che scegli (Google, Bing, DuckDuckGo o Ecosia). «Sostieni il creatore» apre la pagina di sostegno di Vitro. Se decidi di fare una donazione, il pagamento avviene tramite Pix, Ko-fi o PayPal e non passa mai dalle app. La donazione è facoltativa e non sblocca nulla.' },
+                    {
+                        t: 'Funzioni di Windows usate da alcune app', itens: [
+                            'Vitro Diary può usare Windows Hello per bloccare il diario. I dati biometrici restano a Windows: l’app sa solo se la verifica è riuscita.',
+                            'Vitro Clip conserva la cronologia degli appunti solo sul tuo computer. Puoi metterla in pausa quando vuoi.',
+                            'Vitro Shot cattura lo schermo solo quando lo chiedi.',
+                            'Vitro Island legge il brano o il video in riproduzione per mostrarlo nell’isola.',
+                            'Vitro Bar mostra nel dock i programmi aperti.',
+                            'Vitro Search indicizza il menu Start e le tue cartelle personali, solo sul tuo computer.',
+                            'Vitro Sound e Vitro Control cambiano volume, luminosità, Wi-Fi e Bluetooth quando usi i loro comandi.',
+                        ],
+                    },
+                    { t: 'Niente pubblicità, niente tracciamento', p: 'Le app non mostrano pubblicità, non usano strumenti di analisi o di tracciamento e non vendono né condividono dati. Dato che non raccogliamo dati, non raccogliamo nemmeno dati di minori.' },
+                    { t: 'Microsoft Store', p: 'L’installazione e gli aggiornamenti passano da Microsoft Store, che segue l’informativa sulla privacy di Microsoft.' },
+                    { t: 'Modifiche e contatti', p: 'Se questa informativa cambia, cambia anche la data in alto.', contato: 'Domande: ', semContato: 'Domande: usa il contatto di supporto nella pagina dell’app su Microsoft Store.' },
+                ],
+            },
+            ja: {
+                nome: '日本語',
+                titulo: 'プライバシー ポリシー',
+                data: 'Vitro アプリ · {data} 更新',
+                resumo: 'Vitro アプリにはアカウントもサーバーもなく、あなたに関するデータを収集しません。アプリで作成したものは、あなたのパソコンに保存されます。',
+                secoes: [
+                    { t: 'パソコンに保存されるもの', p: 'アプリで作成したものは、すべて Windows アカウント内のファイルに保存されます。メモ、タスク、目標、マインドマップ、ボード、日記とその写真、家計の記録、売買の記録、クリップボード履歴、スクリーンショット、検索インデックス、設定などです。これらが私たちや第三者に送信されることはありません。データはアプリ内で削除できます。' },
+                    {
+                        t: 'インターネットを使うアプリ', p: 'インターネットに接続するのは次のアプリだけで、用途も次のとおりです。', itens: [
+                            'Vitro Convert と Vitro Search: open.er-api.com と api.frankfurter.dev から為替レートをダウンロードします。リクエストにあなたのデータは含まれません。',
+                            'Vitro Widgets と Vitro Suite: 入力した都市の天気予報を Open-Meteo (open-meteo.com) から取得します。位置情報にはアクセスしません。',
+                            'Vitro Wallpapers: Wikimedia Commons と NASA から、パブリック ドメインまたはクリエイティブ・コモンズの画像と動画をダウンロードします。',
+                        ], depois: '通常のインターネット接続と同じく、これらのサービスにはパソコンの IP アドレスが送られ、各サービスのプライバシー ポリシーが適用されます。ほかのアプリはインターネットを使いません。',
+                    },
+                    { t: 'ブラウザーで開くリンク', p: 'Vitro Search の Web 検索は、選んだ検索エンジン (Google、Bing、DuckDuckGo、Ecosia) をブラウザーで開きます。「作者を応援する」は Vitro の応援ページを開きます。寄付をする場合、支払いは Pix、Ko-fi、PayPal で行われ、アプリを経由しません。寄付は任意で、寄付しても機能は追加されません。' },
+                    {
+                        t: '一部のアプリが使う Windows の機能', itens: [
+                            'Vitro Diary は Windows Hello で日記をロックできます。生体情報は Windows が管理し、アプリが受け取るのは認証に成功したかどうかだけです。',
+                            'Vitro Clip はクリップボード履歴をパソコン内だけに保存します。記録はいつでも一時停止できます。',
+                            'Vitro Shot は、あなたが操作したときだけ画面をキャプチャします。',
+                            'Vitro Island は、再生中の曲や動画の情報を読み取ってアイランドに表示します。',
+                            'Vitro Bar は、開いているプログラムをドックに表示します。',
+                            'Vitro Search は、スタート メニューと個人用フォルダーをパソコン内だけでインデックスします。',
+                            'Vitro Sound と Vitro Control は、操作したときに音量、明るさ、Wi-Fi、Bluetooth を変更します。',
+                        ],
+                    },
+                    { t: '広告なし、追跡なし', p: 'アプリには広告がなく、分析ツールや追跡ツールも使わず、データを販売・共有することもありません。データを収集しないため、子どものデータも収集しません。' },
+                    { t: 'Microsoft Store', p: 'インストールと更新は Microsoft Store を通じて行われ、Microsoft のプライバシーに関する声明が適用されます。' },
+                    { t: '変更とお問い合わせ', p: 'このポリシーが変わる場合は、上部の日付も更新されます。', contato: 'お問い合わせ: ', semContato: 'お問い合わせ: Microsoft Store のアプリ ページにあるサポート連絡先をご利用ください。' },
+                ],
+            },
+            'zh-CN': {
+                nome: '中文',
+                titulo: '隐私政策',
+                data: 'Vitro 应用 · 更新于 {data}',
+                resumo: 'Vitro 应用没有账户，也没有服务器，不会收集任何关于你的数据。你在应用中创建的内容都保存在你的电脑上。',
+                secoes: [
+                    { t: '保存在你电脑上的内容', p: '你在应用中创建的一切都保存在你的 Windows 账户中的文件里：笔记、任务、目标、思维导图、白板、日记及照片、财务记录、买卖记录、剪贴板历史、屏幕截图、搜索索引和设置。这些内容不会发送给我们或任何其他人。你可以在应用中删除这些数据。' },
+                    {
+                        t: '应用何时使用互联网', p: '只有以下应用会连接互联网，而且只用于以下用途：', itens: [
+                            'Vitro Convert 和 Vitro Search：从 open.er-api.com 和 api.frankfurter.dev 下载汇率。请求中不包含你的任何数据。',
+                            'Vitro Widgets 和 Vitro Suite：根据你输入的城市，从 Open-Meteo (open-meteo.com) 获取天气预报。应用不会访问你的位置。',
+                            'Vitro Wallpapers：从 Wikimedia Commons 和 NASA 下载公有领域或知识共享许可的图片和视频。',
+                        ], depois: '与任何互联网连接一样，这些服务会收到你电脑的 IP 地址，并遵循各自的隐私政策。其他应用不使用互联网。',
+                    },
+                    { t: '在浏览器中打开的链接', p: 'Vitro Search 的网页搜索会打开你选择的搜索引擎（Google、Bing、DuckDuckGo 或 Ecosia）。“支持作者”会打开 Vitro 的支持页面。如果你决定捐赠，付款通过 Pix、Ko-fi 或 PayPal 完成，不经过应用。捐赠完全自愿，不会解锁任何功能。' },
+                    {
+                        t: '部分应用使用的 Windows 功能', itens: [
+                            'Vitro Diary 可以使用 Windows Hello 锁定日记。生物识别信息由 Windows 处理，应用只知道验证是否成功。',
+                            'Vitro Clip 只在你的电脑上保存剪贴板历史，你可以随时暂停记录。',
+                            'Vitro Shot 只在你要求时截取屏幕。',
+                            'Vitro Island 读取正在播放的歌曲或视频，并显示在灵动岛中。',
+                            'Vitro Bar 在程序坞中显示已打开的程序。',
+                            'Vitro Search 只在你的电脑上为开始菜单和个人文件夹建立索引。',
+                            'Vitro Sound 和 Vitro Control 在你使用其控件时更改音量、亮度、Wi-Fi 和蓝牙。',
+                        ],
+                    },
+                    { t: '无广告，无追踪', p: '应用不显示广告，不使用分析或追踪工具，也不出售或共享数据。由于我们不收集数据，因此也不会收集儿童的数据。' },
+                    { t: 'Microsoft Store', p: '安装和更新通过 Microsoft Store 进行，适用 Microsoft 隐私声明。' },
+                    { t: '变更与联系', p: '如果本政策有变更，顶部的日期也会随之更新。', contato: '如有疑问：', semContato: '如有疑问：请使用 Microsoft Store 应用页面上的支持联系方式。' },
+                ],
+            },
+        };
+
+        const busca = new URLSearchParams(location.search);
+
+        function escolherIdioma() {
+            const pedidos = [busca.get('lang'), ...(navigator.languages ?? [navigator.language])].filter(Boolean);
+            for (const pedido of pedidos) {
+                if (TEXTOS[pedido]) return pedido;
+                const prefixo = pedido.toLowerCase().split('-')[0];
+                const codigo = Object.keys(TEXTOS).find((chave) => chave.toLowerCase().split('-')[0] === prefixo);
+                if (codigo) return codigo;
+            }
+            return 'en';
+        }
+
+        const criar = (tag, texto) => {
+            const elemento = document.createElement(tag);
+            if (texto) elemento.textContent = texto;
+            return elemento;
+        };
+
+        const idioma = escolherIdioma();
+        const textos = TEXTOS[idioma];
+        const data = new Date(`${ATUALIZADA}T12:00:00`).toLocaleDateString(idioma, { dateStyle: 'long' });
+
+        document.documentElement.lang = idioma;
+        document.title = `Vitro · ${textos.titulo}`;
+        document.getElementById('titulo').textContent = textos.titulo;
+        document.getElementById('data').textContent = textos.data.replace('{data}', data);
+        document.getElementById('resumo').textContent = textos.resumo;
+
+        const secoes = document.getElementById('secoes');
+        for (const secao of textos.secoes) {
+            const bloco = criar('section');
+            bloco.append(criar('h2', secao.t));
+            if (secao.p) bloco.append(criar('p', secao.p));
+            if (secao.itens) {
+                const lista = criar('ul');
+                for (const item of secao.itens) lista.append(criar('li', item));
+                bloco.append(lista);
+            }
+            if (secao.depois) bloco.append(criar('p', secao.depois));
+            if (secao.contato) {
+                const linha = criar('p');
+                if (CONTATO) {
+                    const link = criar('a', CONTATO);
+                    link.href = CONTATO.includes('@') ? `mailto:${CONTATO}` : CONTATO;
+                    linha.append(secao.contato, link);
+                } else {
+                    linha.textContent = secao.semContato;
+                }
+                bloco.append(linha);
+            }
+            secoes.append(bloco);
+        }
+
+        const rodape = document.getElementById('idiomas');
+        for (const [codigo, { nome }] of Object.entries(TEXTOS)) {
+            const link = criar('a', nome);
+            link.href = `?lang=${codigo}`;
+            link.lang = codigo;
+            if (codigo === idioma) link.setAttribute('aria-current', 'true');
+            rodape.append(link);
+        }
+    </script>
+</body>
+</html>
